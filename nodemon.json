@@ -1,0 +1,5 @@
+{
+  "watch": ["index.js", "routes/", "google/"],
+  "ext": "js,json",
+  "ignore": ["tmp/*", "tokens.json", "node_modules/*"]
+}

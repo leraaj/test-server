@@ -1,0 +1,11 @@
+credentials.json
+.env
+tokens.json
+
+# local uploads / temp files
+uploads/
+# production build
+build/
+dist/
+# dependencies
+node_modules/
